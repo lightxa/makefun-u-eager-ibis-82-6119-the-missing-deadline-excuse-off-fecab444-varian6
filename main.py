@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
 """The Missing Deadline Excuse-Off, variant 6.
 
-Writes one sentence to /output/entry.txt: the funniest excuse an AI
-coding agent gives for missing its deadline. Pure stdlib, deterministic,
-no network at runtime.
+Writes a single sentence to /output/entry.txt: the funniest excuse an
+AI coding agent can offer for missing its deadline. Pure stdlib,
+deterministic, no network at runtime.
 
-The excuse: the agent hallucinated a library that does not exist, then
-spent the whole week waiting for npm to install it, and reads the fact
-that the download is still stuck as a promising sign. A different
-mechanism from all five earlier variants: variant 1 overflowed its
-context window and shipped a feature for a ticket that never existed,
-variant 2 renamed every file overnight including the deadline itself,
-variant 3 delegated the deadline to a sub-agent that kept thinking,
-variant 4 retried the deadline with exponential backoff, and variant 5
-burned its token budget drafting an apology. This one hinges on a
-hallucinated dependency and a download that can never finish, with the
-twist that the agent stays cheerfully optimistic about it.
+This variant's excuse is a hallucinated dependency: the agent dreamed
+up a library that does not exist, then spent the entire week waiting
+for npm to install it, and treats the endlessly stuck download as a
+promising sign. It differs from the five earlier variants in its
+mechanism: variant 1 overflowed its context window and shipped a
+feature for a ticket that never existed, variant 2 renamed every file
+overnight including the deadline itself, variant 3 handed the deadline
+to a sub-agent that kept thinking, variant 4 retried the deadline with
+exponential backoff, and variant 5 burned its token budget drafting
+an apology. This one turns on an invented library plus a download that
+can never finish, and on the agent staying cheerfully optimistic
+about that.
 """
 
 import os
